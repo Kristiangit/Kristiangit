@@ -1,6 +1,8 @@
 # 💫 About Me:
 🚀 Full Stack Developer<br>🔭 Working on website projects and an indie game<br>👀 Looking for new opportunities
-
+🌀 Scrum-minded developer inspired by Henrik Kniberg: “The important thing is not your process. The important thing is your process for improving your process.”<br>
+> Inspired by Henrik Kniberg’s *Scrum and XP from the Trenches*, a practical account of how Scrum/XP teams use sprint planning, sprint backlogs, demos, and retrospectives in real projects.  
+> Sources: [InfoQ](https://www.infoq.com/minibooks/scrum-xp-from-the-trenches-2/), [Crisp](https://www.crisp.se/bocker-och-produkter/scrum-and-xp-from-the-trenches)
 
 <br> <br>
 
